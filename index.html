@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Minecraft Survival Utils</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Minecraft Survival Utils</h1>
+
+<div class="tool">
+
+<h2>Nether Portal Calculator</h2>
+
+<input id="overX" placeholder="Overworld X">
+<input id="overZ" placeholder="Overworld Z">
+
+<button onclick="calcNether()">Convert</button>
+
+<p id="netherResult"></p>
+
+</div>
+
+
+<div class="tool">
+
+<h2>Overworld → Nether Converter</h2>
+
+<input id="netherX" placeholder="Nether X">
+<input id="netherZ" placeholder="Nether Z">
+
+<button onclick="calcOverworld()">Convert</button>
+
+<p id="overResult"></p>
+
+</div>
+
+
+<div class="tool">
+
+<h2>Slime Chunk Finder</h2>
+
+<input id="seed" placeholder="World Seed">
+<input id="chunkX" placeholder="Chunk X">
+<input id="chunkZ" placeholder="Chunk Z">
+
+<button onclick="checkSlime()">Check</button>
+
+<p id="slimeResult"></p>
+
+</div>
+
+
+<div class="tool">
+
+<h2>Durability Calculator</h2>
+
+<input id="maxDur" placeholder="Max durability">
+<input id="currentDur" placeholder="Current durability">
+
+<button onclick="calcDur()">Calculate</button>
+
+<p id="durResult"></p>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
